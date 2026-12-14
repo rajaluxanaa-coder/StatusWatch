@@ -106,12 +106,12 @@ Prerequisites
 - MongoDB Atlas account or a MongoDB instance
 - Git
 
-1. Clone the repository
+1. Clone the Repository
 
 git clone https://github.com/rajaluxanaa-coder/StatusWatch.git
 cd StatusWatch
 
-2. Configure the backend
+2. Configure the Backend
 
 cd server
 npm install
@@ -124,7 +124,7 @@ JWT_SECRET=your_secure_secret_key
 
 Replace the example values with your own configuration. Never upload your actual ".env" file to GitHub.
 
-3. Start the backend
+3. Start the Backend
 
 From the "server" folder, run:
 
@@ -132,9 +132,9 @@ node server.js
 
 The backend runs at:
 
-"http://localhost:5000"
+http://localhost:5000
 
-4. Configure the frontend
+4. Configure the Frontend
 
 Open a second terminal from the project root:
 
@@ -144,7 +144,7 @@ npm run dev
 
 Open the frontend URL shown in the terminal, normally:
 
-"http://localhost:5173"
+http://localhost:5173
 
 API Overview
 
