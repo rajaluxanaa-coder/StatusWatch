@@ -1,22 +1,21 @@
-StatusWatch – Incident & Service Status Tracker
+
+# StatusWatch – Incident & Service Status Tracker
 
 StatusWatch is a MERN-stack web application that provides a centralized dashboard for monitoring service availability, managing incidents, and tracking incident updates.
 
 Administrators can manage services and incidents through a secure admin panel, while visitors can view the current system status through a public dashboard.
 
-Features
+## Features
 
-Public Dashboard
-
+### Public Dashboard
 - View overall system status.
 - Monitor registered services and their current status.
-- View active incidents and resolved incident statistics.
+- View active and resolved incidents.
 - Track service status history.
 - View service uptime estimates.
 - Read incident update timelines.
 
-Admin Management
-
+### Admin Management
 - Secure administrator login using JWT authentication.
 - Create, edit, and delete services.
 - Create, edit, and delete incidents.
@@ -25,39 +24,16 @@ Admin Management
 - Post incident timeline updates.
 - Automatically update affected service statuses based on active incidents.
 
-Service Status Levels
+## Technology Stack
 
-- Operational
-- Degraded Performance
-- Partial Outage
-- Major Outage
-
-Incident Severity Levels
-
-- Low
-- Medium
-- High
-- Critical
-
-Incident Status Levels
-
-- Investigating
-- Identified
-- Monitoring
-- Resolved
-
-Technology Stack
-
-Frontend
-
+### Frontend
 - React.js
 - Vite
 - JavaScript
 - HTML
 - CSS
 
-Backend
-
+### Backend
 - Node.js
 - Express.js
 - MongoDB
@@ -65,15 +41,16 @@ Backend
 - JWT Authentication
 - bcryptjs
 
-Development Tools
-
+### Development Tools
 - Visual Studio Code
 - Git and GitHub
 - Postman
 
-Project Structure
+## Project Structure
 
+```text
 StatusWatch/
+│
 ├── client/
 │   ├── public/
 │   └── src/
@@ -97,76 +74,87 @@ StatusWatch/
 │
 ├── .gitignore
 └── README.md
+```
 
-Installation and Setup
+## Installation and Setup
 
-Prerequisites
-
+### Prerequisites
 - Node.js and npm
 - MongoDB Atlas account or a MongoDB instance
 - Git
 
-1. Clone the Repository
+### 1. Clone the Repository
 
+```bash
 git clone https://github.com/rajaluxanaa-coder/StatusWatch.git
 cd StatusWatch
+```
 
-2. Configure the Backend
+### 2. Install Backend Dependencies
 
+```bash
 cd server
 npm install
+```
 
-Create a ".env" file inside the "server" folder:
+### 3. Configure Environment Variables
 
+Create a `.env` file inside the `server` folder.
+
+```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secure_secret_key
+```
 
-Replace the example values with your own configuration. Never upload your actual ".env" file to GitHub.
+Replace the example values with your own configuration. Do not upload your actual `.env` file to GitHub.
 
-3. Start the Backend
+### 4. Start the Backend
 
-From the "server" folder, run:
-
+```bash
 node server.js
+```
 
-The backend runs at:
+Backend URL:
 
-http://localhost:5000
+`http://localhost:5000`
 
-4. Configure the Frontend
+### 5. Install and Start the Frontend
 
-Open a second terminal from the project root:
+Open another terminal from the project root.
 
+```bash
 cd client
 npm install
 npm run dev
+```
 
-Open the frontend URL shown in the terminal, normally:
+Frontend URL:
 
-http://localhost:5173
+`http://localhost:5173`
 
-API Overview
+## API Overview
 
-Method| Endpoint| Purpose
-GET| "/api/services"| Retrieve services
-POST| "/api/services"| Create a service
-PUT| "/api/services/:id"| Update a service
-DELETE| "/api/services/:id"| Delete a service
-GET| "/api/incidents"| Retrieve incidents
-POST| "/api/incidents"| Create an incident
-PUT| "/api/incidents/:id"| Update an incident
-DELETE| "/api/incidents/:id"| Delete an incident
-POST| "/api/auth/login"| Administrator login
-GET| "/api/dashboard/stats"| Retrieve dashboard statistics
-GET| "/api/incident-updates/:incidentId"| Retrieve incident timeline
-POST| "/api/incident-updates/:incidentId"| Add an incident update
-GET| "/api/service-history/:serviceId"| Retrieve service status history
-GET| "/api/uptime/:serviceId"| Retrieve service uptime estimate
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET | `/api/services` | Retrieve services |
+| POST | `/api/services` | Create a service |
+| PUT | `/api/services/:id` | Update a service |
+| DELETE | `/api/services/:id` | Delete a service |
+| GET | `/api/incidents` | Retrieve incidents |
+| POST | `/api/incidents` | Create an incident |
+| PUT | `/api/incidents/:id` | Update an incident |
+| DELETE | `/api/incidents/:id` | Delete an incident |
+| POST | `/api/auth/login` | Administrator login |
+| GET | `/api/dashboard/stats` | Retrieve dashboard statistics |
+| GET | `/api/incident-updates/:incidentId` | Retrieve incident timeline |
+| POST | `/api/incident-updates/:incidentId` | Add an incident update |
+| GET | `/api/service-history/:serviceId` | Retrieve service status history |
+| GET | `/api/uptime/:serviceId` | Retrieve service uptime estimate |
 
 Administrator operations require authentication.
 
-Testing Performed
+## Testing Performed
 
 The following application features were manually tested:
 
@@ -179,26 +167,26 @@ The following application features were manually tested:
 - Service status history and uptime display.
 - Incident status changes and resolution.
 
-Security Notes
+## Security Notes
 
-- Environment variables are stored in a local ".env" file.
-- ".env" files and "node_modules" are excluded from Git tracking.
+- Environment variables are stored in a local `.env` file.
+- `.env` files and `node_modules` are excluded from Git tracking.
 - Administrator passwords are hashed using bcryptjs.
 - JWT authentication protects administrator operations.
 
-Future Improvements
+## Future Improvements
 
 - Real-time service health monitoring.
 - Automated uptime tracking.
 - Email notifications for incidents.
 - Deployment to a cloud hosting platform.
 
-Author
+## Author
 
-Rajaluxanaa S.
+**Rajaluxanaa S.**
 
-GitHub: https://github.com/rajaluxanaa-coder
+GitHub: [rajaluxanaa-coder](https://github.com/rajaluxanaa-coder)
 
 ---
 
-StatusWatch – Reliable service monitoring and incident transparency.
+*StatusWatch – Reliable service monitoring and incident transparency.*
